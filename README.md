@@ -27,6 +27,12 @@ The first public APK will appear in Releases when it is ready. Download only fro
 
 The speech recogniser runs on the phone; commands are sent to the paired TV over the local network. No Sid account is required.
 
+## Privacy and third-party software
+
+- [Privacy information](PRIVACY.md)
+- [Third-party software notices](THIRD-PARTY-NOTICES.txt)
+- [Apache License 2.0](licenses/Apache-2.0.txt)
+
 ## Updates and support
 
 For subsequent APK updates, install the new version over the existing version where Android permits it.
