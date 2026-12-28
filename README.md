@@ -1,2 +1,36 @@
-# SidsRef
-Sid's Referre Phone App
+# Sid's Referee
+
+The free Android companion app for **Scouse Sid's Darts Scoring** on compatible Fire TV devices.
+
+Use your phone as the referee's remote: enter scores by voice or by typing, confirm throws and checkouts, correct scores and manage your match. A Fire TV running the main scoring app is required; this is not a standalone darts scoreboard.
+
+## Download
+
+[View official releases](https://github.com/Wproject44/SidsRef/releases).
+
+The first public APK will appear in Releases when it is ready. Download only from this official repository.
+
+## Requirements
+
+- A compatible Android phone (Android 7.1 or later, ARM processor).
+- Scouse Sid's Darts Scoring installed on a compatible Fire OS device.
+- Both devices on the same local network.
+- Microphone permission for voice scoring; camera permission for QR pairing.
+
+## Getting started
+
+1. Download the APK from the latest published release and open it with Android's package installer. If prompted, allow installation from the browser or file manager you are using. You can revoke that permission afterwards. Keep Android's security protections enabled.
+2. Open the darts scoring app on your Fire TV and select **Connect phone**.
+3. Open **Sid's Referee** on your Android phone and scan the QR code displayed on the TV.
+4. Use the microphone or the typed score controls. Confirm the proposed score before it is added.
+5. For a quiet game, you can simply use the phone's manual controls.
+
+The speech recogniser runs on the phone; commands are sent to the paired TV over the local network. No Sid account is required.
+
+## Updates and support
+
+For subsequent APK updates, install the new version over the existing version where Android permits it.
+
+Report general issues through the [Issues page](https://github.com/Wproject44/SidsRef/issues). Do not post personal details, player names or private recordings in a public issue.
+
+This repository is for distributing the companion app and its documentation. The application source code and signing keys are not published here.
