@@ -8,7 +8,9 @@ Use your phone as the referee's remote: enter scores by voice or by typing, conf
 
 [View official releases](https://github.com/Wproject44/SidsRef/releases).
 
-The first public APK will appear in Releases when it is ready. Download only from this official repository.
+**[Download Sid's Referee 0.42 (APK)](https://github.com/Wproject44/SidsRef/releases/download/v0.42/Sids-Referee-0.42.apk)** — 47.7 MB.
+
+Download only from this official repository. The public release and package checksum have been verified.
 
 ### Release 0.42 — package verification
 
