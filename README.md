@@ -10,6 +10,16 @@ Use your phone as the referee's remote: enter scores by voice or by typing, conf
 
 The first public APK will appear in Releases when it is ready. Download only from this official repository.
 
+### Release 0.42 — package verification
+
+- File: `Sids-Referee-0.42.apk`
+- Application ID: `uk.oche.link.phone`
+- Version code: 42
+- SHA-256: `504bb0c3031fb66d1dd57f4468fd40bf3998e3c96ddb2349f8cce6cb20866cb7`
+- Signing certificate SHA-256: `7333f62aad20801c9e66c1ba597a499f972dc7d644b3d4af544f62fe8cf75dc9`
+
+The package signature has been verified. These checksums identify the prepared 0.42 package; its publication status is shown on the Releases page.
+
 ## Requirements
 
 - A compatible Android phone (Android 7.1 or later, ARM processor).
